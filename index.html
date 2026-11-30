@@ -36,22 +36,34 @@
       <button type="button" id="add-btn">Добавить заявку</button>
       <p id="error-msg" class="error-msg"></p>
     </section>
-      <div class="filter-group">
-        <label for="filter-category">Фильтр по категории:</label>
-        <select id="filter-category">
-          <option value="all">Все категории</option>
-          <option value="Оборудование">Оборудование</option>
-          <option value="Аудитория">Аудитория</option>
-          <option value="Другое">Другое</option>
-        </select>
-      </div>
 
+    <section class="list-section">
+      <div class="filters">
+        <div class="filter-group">
+          <label for="filter-status">Фильтр по статусу:</label>
+          <select id="filter-status">
+            <option value="all">Все</option>
+            <option value="open">Открытые</option>
+            <option value="closed">Выполненные</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-category">Фильтр по категории:</label>
+          <select id="filter-category">
+            <option value="all">Все категории</option>
+            <option value="Оборудование">Оборудование</option>
+            <option value="Аудитория">Аудитория</option>
+            <option value="Другое">Другое</option>
+          </select>
+        </div>
+      </div>
 
       <ul id="ticket-list" class="ticket-list"></ul>
     </section>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
